@@ -1,0 +1,16 @@
+{
+  "name": "RunAI — AI Running Coach",
+  "short_name": "RunAI",
+  "description": "GPS run tracking, a training plan built around you, and an AI running coach.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2E47FF",
+  "theme_color": "#2E47FF",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

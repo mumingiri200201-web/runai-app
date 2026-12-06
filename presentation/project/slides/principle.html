@@ -1,0 +1,9 @@
+<section id="principle" class="dark" style="justify-content:center" data-transition="fade">
+<p class="eyebrow">AI design principle</p>
+<p class="quote rise" style="color:#F5F4EF;width:1500px">The rules decide. <span class="hl">The AI explains.</span></p>
+<div class="grid2 rise d2" style="width:1500px">
+<p>A deterministic engine makes every training calculation and plan change, so behaviour is consistent and testable.</p>
+<p>The LLM gets a structured snapshot of the runner’s data and turns it into advice. When it decides a change is needed, it calls the <b>adapt_plan</b> tool, which runs the same engine.</p>
+</div>
+<aside>This is the key design decision. The AI never controls the training system directly. That avoids inconsistent or unsafe plans from a language model, makes the system testable, and means the app still works without an API key: it falls back to the rules-based recommendations and says so in the interface.</aside>
+</section>

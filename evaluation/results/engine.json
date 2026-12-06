@@ -1,0 +1,285 @@
+{
+ "gps": [
+  {
+   "model": "independent",
+   "noise_m": 0,
+   "v1_err_pct": 0.0,
+   "v1_sd": 0.0,
+   "v2_err_pct": 0.0,
+   "v2_sd": 0.0
+  },
+  {
+   "model": "independent",
+   "noise_m": 2,
+   "v1_err_pct": 47.97,
+   "v1_sd": 1.45,
+   "v2_err_pct": 0.38,
+   "v2_sd": 0.06
+  },
+  {
+   "model": "independent",
+   "noise_m": 4,
+   "v1_err_pct": 108.24,
+   "v1_sd": 2.12,
+   "v2_err_pct": 1.61,
+   "v2_sd": 0.1
+  },
+  {
+   "model": "independent",
+   "noise_m": 6,
+   "v1_err_pct": 121.3,
+   "v1_sd": 1.96,
+   "v2_err_pct": 3.85,
+   "v2_sd": 0.12
+  },
+  {
+   "model": "independent",
+   "noise_m": 8,
+   "v1_err_pct": 130.08,
+   "v1_sd": 2.7,
+   "v2_err_pct": 7.04,
+   "v2_sd": 0.44
+  },
+  {
+   "model": "independent",
+   "noise_m": 10,
+   "v1_err_pct": 135.38,
+   "v1_sd": 3.16,
+   "v2_err_pct": 11.35,
+   "v2_sd": 0.74
+  },
+  {
+   "model": "correlated",
+   "noise_m": 0,
+   "v1_err_pct": 0.0,
+   "v1_sd": 0.0,
+   "v2_err_pct": 0.0,
+   "v2_sd": 0.0
+  },
+  {
+   "model": "correlated",
+   "noise_m": 2,
+   "v1_err_pct": 2.21,
+   "v1_sd": 0.1,
+   "v2_err_pct": 0.14,
+   "v2_sd": 0.11
+  },
+  {
+   "model": "correlated",
+   "noise_m": 4,
+   "v1_err_pct": 9.18,
+   "v1_sd": 0.3,
+   "v2_err_pct": 0.53,
+   "v2_sd": 0.15
+  },
+  {
+   "model": "correlated",
+   "noise_m": 6,
+   "v1_err_pct": 21.91,
+   "v1_sd": 0.78,
+   "v2_err_pct": 1.34,
+   "v2_sd": 0.36
+  },
+  {
+   "model": "correlated",
+   "noise_m": 8,
+   "v1_err_pct": 38.76,
+   "v1_sd": 1.11,
+   "v2_err_pct": 2.37,
+   "v2_sd": 0.44
+  },
+  {
+   "model": "correlated",
+   "noise_m": 10,
+   "v1_err_pct": 58.38,
+   "v1_sd": 1.2,
+   "v2_err_pct": 4.0,
+   "v2_sd": 0.51
+  }
+ ],
+ "splits": {
+  "n": 9,
+  "max_abs_err_s": 0
+ },
+ "spikes": {
+  "true_km": 5.0,
+  "clean_km": 5.04,
+  "clean_v1_km": 9.18,
+  "spiked_v1_km": 9.16,
+  "spiked_filtered_km": 5.04,
+  "spiked_naive_km": 13.686
+ },
+ "pause": {
+  "with_seg_km": 4.0,
+  "expected_km": 4.0
+ },
+ "plans": {
+  "n_plans": 135,
+  "n_weeks": 2025,
+  "violations": {
+   "volume_jump": 30,
+   "long_not_longest": 0,
+   "too_many_quality": 0,
+   "back_to_back_quality": 0,
+   "long_over_cap": 0,
+   "race_not_last": 0
+  },
+  "table": [
+   {
+    "exp": "beginner",
+    "dist": "5K",
+    "start_km": 28.4,
+    "peak_km": 31.5,
+    "long_max": 10.0,
+    "weeks": 15
+   },
+   {
+    "exp": "beginner",
+    "dist": "10K",
+    "start_km": 28.4,
+    "peak_km": 31.5,
+    "long_max": 10.0,
+    "weeks": 15
+   },
+   {
+    "exp": "beginner",
+    "dist": "HM",
+    "start_km": 28.4,
+    "peak_km": 32.8,
+    "long_max": 10.5,
+    "weeks": 15
+   },
+   {
+    "exp": "beginner",
+    "dist": "M",
+    "start_km": 28.4,
+    "peak_km": 38.3,
+    "long_max": 12.5,
+    "weeks": 15
+   },
+   {
+    "exp": "beginner",
+    "dist": "Ultra",
+    "start_km": 28.4,
+    "peak_km": 38.3,
+    "long_max": 12.5,
+    "weeks": 15
+   },
+   {
+    "exp": "intermediate",
+    "dist": "5K",
+    "start_km": 28.4,
+    "peak_km": 31.5,
+    "long_max": 10.0,
+    "weeks": 15
+   },
+   {
+    "exp": "intermediate",
+    "dist": "10K",
+    "start_km": 28.4,
+    "peak_km": 33.9,
+    "long_max": 11.0,
+    "weeks": 15
+   },
+   {
+    "exp": "intermediate",
+    "dist": "HM",
+    "start_km": 28.4,
+    "peak_km": 37.8,
+    "long_max": 12.5,
+    "weeks": 15
+   },
+   {
+    "exp": "intermediate",
+    "dist": "M",
+    "start_km": 28.4,
+    "peak_km": 37.8,
+    "long_max": 12.5,
+    "weeks": 15
+   },
+   {
+    "exp": "intermediate",
+    "dist": "Ultra",
+    "start_km": 28.4,
+    "peak_km": 37.8,
+    "long_max": 12.5,
+    "weeks": 15
+   },
+   {
+    "exp": "advanced",
+    "dist": "5K",
+    "start_km": 28.4,
+    "peak_km": 32.9,
+    "long_max": 10.5,
+    "weeks": 15
+   },
+   {
+    "exp": "advanced",
+    "dist": "10K",
+    "start_km": 28.4,
+    "peak_km": 33.9,
+    "long_max": 11.0,
+    "weeks": 15
+   },
+   {
+    "exp": "advanced",
+    "dist": "HM",
+    "start_km": 28.4,
+    "peak_km": 38.3,
+    "long_max": 12.5,
+    "weeks": 15
+   },
+   {
+    "exp": "advanced",
+    "dist": "M",
+    "start_km": 28.4,
+    "peak_km": 37.8,
+    "long_max": 12.5,
+    "weeks": 15
+   },
+   {
+    "exp": "advanced",
+    "dist": "Ultra",
+    "start_km": 28.4,
+    "peak_km": 37.8,
+    "long_max": 12.5,
+    "weeks": 15
+   }
+  ]
+ },
+ "plan_gen_ms": 0.42,
+ "process_3300pts_ms": 21.41,
+ "process_npts": 3300,
+ "classify": [
+  {
+   "km": 8.0,
+   "pace": "6:27",
+   "target": "6:06\u20136:48",
+   "cls": "asplanned"
+  },
+  {
+   "km": 8.2,
+   "pace": "5:44",
+   "target": "6:06\u20136:48",
+   "cls": "minor"
+  },
+  {
+   "km": 6.6,
+   "pace": "6:27",
+   "target": "6:06\u20136:48",
+   "cls": "minor"
+  },
+  {
+   "km": 4.0,
+   "pace": "6:27",
+   "target": "6:06\u20136:48",
+   "cls": "partial"
+  },
+  {
+   "km": 8.0,
+   "pace": "5:11",
+   "target": "6:06\u20136:48",
+   "cls": "different"
+  }
+ ]
+}

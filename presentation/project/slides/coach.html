@@ -1,0 +1,18 @@
+<section id="coach">
+<div class="head">
+<p class="eyebrow">The AI coach</p>
+<h2>Advice grounded in the runner’s own data</h2>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:64px">
+<div style="display:flex;flex-direction:column;gap:24px">
+<h3>What the coach sees</h3>
+<p class="small">A structured snapshot of 12 sections, about 4,200 characters:</p>
+<p class="small">Profile and goal · pace zones · training load · six weeks of planned vs actual volume · this week and next · last 10 runs with RPE and notes · race estimates · personal records · recent plan changes · engine recommendations</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:24px">
+<div class="card"><h3>Safe by design</h3><p class="small">No medical diagnoses. Predictions are labelled as estimates, not guarantees.</p></div>
+<div class="card"><h3>Works without a key</h3><p class="small">With no API key, feedback and chat fall back to the rules-based engine and the app says so.</p></div>
+</div>
+</div>
+<aside>The coach uses the Claude API. Instead of guessing, it gets a compact JSON snapshot of the runner’s real data, about 4,200 characters. The safety rules are in the prompt: no diagnoses, and estimates are always called estimates. If there is no API key the whole app still works on the rules engine.</aside>
+</section>

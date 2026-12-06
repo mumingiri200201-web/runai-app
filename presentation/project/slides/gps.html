@@ -1,0 +1,22 @@
+<section id="gps" class="withfoot">
+<div class="head">
+<p class="eyebrow">Evaluation · GPS accuracy</p>
+<h2>Distance error cut by over 90%</h2>
+</div>
+<div style="display:grid;grid-template-columns:520px 1fr;gap:64px;align-items:start">
+<div style="display:flex;flex-direction:column;gap:40px">
+<div class="stat"><p class="big">135% → 11%</p><p class="small">Distance error with 10 m random GPS noise, first version vs final</p></div>
+<div class="stat"><p class="big">5.04 km</p><p class="small">Measured on a 5 km route with GPS spikes added (the unfiltered method gave 13.7 km)</p></div>
+</div>
+<table>
+<tr><th>GPS noise</th><th class="num">Version 1 error</th><th class="num">Final error</th></tr>
+<tr><td>2 m</td><td class="num">48.0%</td><td class="num good">0.4%</td></tr>
+<tr><td>4 m</td><td class="num">108.2%</td><td class="num good">1.6%</td></tr>
+<tr><td>6 m</td><td class="num">121.3%</td><td class="num good">3.9%</td></tr>
+<tr><td>8 m</td><td class="num">130.1%</td><td class="num good">7.0%</td></tr>
+<tr><td>10 m</td><td class="num">135.4%</td><td class="num good">11.4%</td></tr>
+</table>
+</div>
+<p class="foot">Simulated independent noise. With correlated noise at 10 m, error fell from 58.4% to 4.0%. Km splits matched exactly (9 of 9); pauses were excluded correctly. Source: evaluation/results/engine.json</p>
+<aside>The final run-processing pipeline filters by accuracy, removes spikes, smooths positions over plus or minus 5 seconds, and handles pauses. Compared with the first version, distance error drops sharply at every noise level. Processing 3,300 GPS points takes about 21 milliseconds.</aside>
+</section>

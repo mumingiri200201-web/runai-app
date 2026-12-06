@@ -1,0 +1,47 @@
+{
+ "POST /api/runs": {
+  "n": 30,
+  "median_ms": 54.3,
+  "p95_ms": 100.9,
+  "points_range": [
+   1608,
+   3709
+  ]
+ },
+ "POST /api/auth/login": {
+  "n": 20,
+  "median_ms": 314.5,
+  "p95_ms": 327.5
+ },
+ "GET /api/dashboard": {
+  "n": 50,
+  "median_ms": 21.6,
+  "p95_ms": 26.2
+ },
+ "GET /api/plan": {
+  "n": 50,
+  "median_ms": 22.0,
+  "p95_ms": 28.0
+ },
+ "GET /api/analytics": {
+  "n": 50,
+  "median_ms": 17.7,
+  "p95_ms": 20.1
+ },
+ "GET /api/runs": {
+  "n": 50,
+  "median_ms": 18.3,
+  "p95_ms": 22.6
+ },
+ "GET /api/runs/{id}": {
+  "n": 50,
+  "median_ms": 18.7,
+  "p95_ms": 23.7
+ },
+ "POST /api/coach/messages (fallback)": {
+  "n": 20,
+  "median_ms": 21.6,
+  "p95_ms": 28.9
+ },
+ "payload_10km_bytes": 146805
+}

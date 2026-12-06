@@ -1,0 +1,30 @@
+{
+ "v1": {
+  "plans": 135,
+  "weeks": 2025,
+  "long_not_longest": 471,
+  "wk1_over_110": 45,
+  "jump10": 98,
+  "jump30": 0,
+  "q_gt2": 0,
+  "b2b_hard": 0,
+  "race_last": 135,
+  "wk1_ratio_max": 2.11,
+  "max_jump_pct": 16.3,
+  "p95_jump_pct": 10.6
+ },
+ "v2": {
+  "plans": 135,
+  "weeks": 2025,
+  "long_not_longest": 0,
+  "wk1_over_110": 0,
+  "jump10": 75,
+  "jump30": 0,
+  "q_gt2": 0,
+  "b2b_hard": 0,
+  "race_last": 135,
+  "wk1_ratio_max": 1.0,
+  "max_jump_pct": 26.4,
+  "p95_jump_pct": 10.0
+ }
+}

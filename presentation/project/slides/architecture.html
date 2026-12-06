@@ -1,0 +1,28 @@
+<section id="architecture">
+<div class="head">
+<p class="eyebrow">Architecture</p>
+<h2>Three tiers and one external AI</h2>
+</div>
+<div class="arch">
+<div class="tier rise d1">
+<p class="tag">Frontend</p>
+<h3>React + TypeScript</h3>
+<p class="small">Vite PWA, installable on a phone. Today dashboard, plan calendar, live GPS tracker, run map (Leaflet / OpenStreetMap), progress charts (Recharts), coach chat.</p>
+</div>
+<div class="tier core rise d2">
+<p class="tag">Backend · FastAPI</p>
+<h3>Rules engine + services</h3>
+<p class="mono">training_engine.py</p>
+<p class="mono">run_processing.py</p>
+<p class="mono">adaptive.py · analytics.py</p>
+<p class="mono">ai_coach.py → Claude API</p>
+<p class="small">REST/JSON with JWT auth and bcrypt passwords.</p>
+</div>
+<div class="tier rise d3">
+<p class="tag">Data</p>
+<h3>PostgreSQL</h3>
+<p class="small">Users, profiles, goals, plans, workouts, runs, feedback, AI analyses, plan adjustments, notifications and chat messages. Each user’s data is isolated.</p>
+</div>
+</div>
+<aside>The React app sends raw GPS points and user actions to the FastAPI backend. The backend services do all the calculations: plan generation, run processing, adaptation and analytics. Only the coach service talks to the Claude API. Everything is stored in PostgreSQL. Deployment is a single Docker image, with a Render config included.</aside>
+</section>

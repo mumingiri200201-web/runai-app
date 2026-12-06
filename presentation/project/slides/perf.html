@@ -1,0 +1,20 @@
+<section id="perf" class="alt withfoot">
+<div class="head">
+<p class="eyebrow">Evaluation · Speed</p>
+<h2>Fast enough to feel instant</h2>
+</div>
+<div class="stats">
+<div class="stat"><p class="big">~20 ms</p><p class="small">Median for dashboard, plan, analytics and run history</p></div>
+<div class="stat"><p class="big">54 ms</p><p class="small">Median to upload and fully process a run of 1,600–3,700 GPS points</p></div>
+<div class="stat"><p class="big">21 tests</p><p class="small">Automated API and engine tests, run on SQLite</p></div>
+</div>
+<table>
+<tr><th>Endpoint</th><th class="num">Median</th><th class="num">95th percentile</th></tr>
+<tr><td>GET /api/dashboard</td><td class="num">21.6 ms</td><td class="num">26.2 ms</td></tr>
+<tr><td>POST /api/runs (full processing)</td><td class="num">54.3 ms</td><td class="num">100.9 ms</td></tr>
+<tr><td>POST /api/coach/messages (fallback)</td><td class="num">21.6 ms</td><td class="num">28.9 ms</td></tr>
+<tr><td>POST /api/auth/login (bcrypt, deliberately slow)</td><td class="num">314.5 ms</td><td class="num">327.5 ms</td></tr>
+</table>
+<p class="foot">Measured locally, 20–50 requests per endpoint. Source: evaluation/results/api.json</p>
+<aside>Most screens respond in about 20 milliseconds. Uploading a run, which includes filtering, splits, classification, records and adaptation, takes about 54 milliseconds. Login is slower on purpose, because bcrypt password hashing is designed to be slow to resist attacks. These are local measurements; the live AI coach adds the Claude API’s response time on top.</aside>
+</section>

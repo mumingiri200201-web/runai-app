@@ -1,0 +1,18 @@
+<section id="plans" class="alt withfoot">
+<div class="head">
+<p class="eyebrow">Evaluation · Plan safety</p>
+<h2>135 plans, 2,025 weeks, checked by rule</h2>
+</div>
+<table>
+<tr><th>Safety check</th><th class="num">Version 1</th><th class="num">Final</th></tr>
+<tr><td>Weeks where the long run isn’t the longest run</td><td class="num">471</td><td class="num good">0</td></tr>
+<tr><td>Plans whose first week is over 110% of current volume</td><td class="num">45</td><td class="num good">0</td></tr>
+<tr><td>Largest first-week volume, as a multiple of current</td><td class="num">2.11×</td><td class="num good">1.00×</td></tr>
+<tr><td>Weeks rising more than 10% on the week before</td><td class="num">98</td><td class="num good">75</td></tr>
+<tr><td>Weeks with more than two quality sessions</td><td class="num">0</td><td class="num good">0</td></tr>
+<tr><td>Back-to-back hard days</td><td class="num">0</td><td class="num good">0</td></tr>
+<tr><td>Plans ending on race day</td><td class="num">135 of 135</td><td class="num good">135 of 135</td></tr>
+</table>
+<p class="foot">135 runner profiles across 3 experience levels and 5 race distances. Plan generation takes 0.42 ms. Source: evaluation/results/plan_metrics.json</p>
+<aside>The plan generator was tested across 135 runner profiles. The final version removes the two serious problems of the first version: long runs that weren’t the longest run of the week, and first weeks that jumped far above what the runner was already doing. Be honest about the 10% rule: 75 weeks still rise more than 10%, mostly small rounding steps (95th percentile is exactly 10%), but the single largest jump is 26.4%, which is an area to tighten.</aside>
+</section>
